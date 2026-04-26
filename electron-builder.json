@@ -1,0 +1,15 @@
+{
+  "appId": "com.claude-desktop.app",
+  "productName": "Claude Desktop",
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "dist/**/*",
+    "dist-electron/**/*"
+  ],
+  "mac": {
+    "target": ["dmg"],
+    "icon": null
+  }
+}
